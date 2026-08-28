@@ -14,7 +14,6 @@ DOMAIN-SUFFIX,3gppnetwork.org
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,dl.google.com
 DOMAIN-SUFFIX,t-mobile.com
-DOMAIN-KEYWORD,10jqka.com.cn
 DOMAIN-KEYWORD,callerprofile
 DOMAIN-KEYWORD,epdg
 IP-CIDR,8.8.0.0/16,no-resolve
