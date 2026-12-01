@@ -21,3 +21,4 @@ IP-CIDR,8.8.0.0/16,no-resolve
 IP-CIDR,66.94.0.0/19,no-resolve
 IP-CIDR,148.135.0.0/16,no-resolve
 IP-CIDR,208.54.0.0/16,no-resolve
+IP-CIDR6,2607:f8b0::/48,no-resolve
